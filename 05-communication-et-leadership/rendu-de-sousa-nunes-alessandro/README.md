@@ -2,42 +2,60 @@
 
 - **Étudiant :** De Sousa Nunes Alessandro – CFC 3
 - **Formateur référent :** Morrad
-- **Semaine PPE :** décembre 2026 (3 jours de cours)
-- **Projet choisi :** projet 2 – Compte-rendu de réunion et plan de communication projet
+- **Semaine PPE :** décembre 2026
 
-## Pourquoi le projet 2
+## Les 5 projets seront réalisés
 
-La consigne demande de choisir **un** des 5 projets. Avec 3 jours disponibles, j'ai choisi le projet 2 : ses trois livrables (compte-rendu, cartographie des parties prenantes, plan de communication) se répartissent naturellement sur les 3 jours et peuvent tous être prouvés par écrit. Les projets 1 et 5 se terminent par une présentation orale, et les projets 3 et 4 demandent un jeu de rôle ou une séance en groupe.
+La consigne demande de choisir **un** des 5 projets. Comme pour mon rendu du cours 306, je réalise **les 5**, pour pratiquer toutes les techniques du cours. Les projets 1 à 3 sont terminés ; les projets 4 et 5 suivent.
 
-## Cas étudié
+## Un seul cas pour tous les projets
 
-Une PME de 20 personnes (la même que dans mon rendu du cours 306) remplace son serveur de messagerie Exchange, en fin de support, par **Microsoft 365**. Le projet touche toutes les parties prenantes visées par l'énoncé : la direction (qui décide et finance), l'équipe technique (qui réalise, avec un prestataire) et les utilisateurs finaux (dont le travail quotidien est impacté).
+Tous les projets portent sur la même situation, pour qu'ils se répondent : une PME de 20 personnes (la même que dans mon rendu du cours 306) remplace son serveur de messagerie, en fin de support, par **Microsoft 365**. On y retrouve une direction qui décide et finance, une équipe technique avec un prestataire, et des utilisateurs dont le travail change.
+
+| Projet | Ce qu'il apporte au cas |
+|---|---|
+| 1 | Convaincre la direction (non technique) de lancer le projet |
+| 2 | Lancer le projet : réunion, parties prenantes, plan de communication |
+| 3 | Gérer un conflit dans l'équipe technique pendant la préparation |
 
 ## Formateur absent : parties simulées
 
-L'étape 1 demande de « participer ou simuler une réunion de projet ». Aucune réunion réelle n'a eu lieu : la réunion de lancement est **simulée**, ce qui est signalé dans le document par un encadré rouge « Simulation ». Les participants sont désignés par leur rôle. La validation du formateur est laissée vide.
+Plusieurs étapes demandent une intervention du formateur ou d'un groupe (présentation devant un public, réunion, scénario de conflit, jeu de rôle). Le formateur n'étant pas présent, ces étapes sont **simulées** et signalées dans chaque document par un encadré rouge « Simulation ». Les validations du formateur sont laissées vides.
 
-## Contenu, jour par jour
+| Projet | Partie simulée |
+|---|---|
+| 1 | Présentation non faite devant un public : le retour écrit est une auto-évaluation, avec une grille d'observation prête pour le formateur |
+| 2 | Réunion de lancement simulée (autorisé par la consigne) ; notes d'intérêt et d'influence estimées |
+| 3 | Scénario de conflit construit par moi ; entretien de médiation en jeu de rôle (autorisé par la consigne) ; personnes fictives |
 
-Chaque livrable est fourni en version de travail (Word ou Excel), **en PDF** (lisible directement dans GitHub) et en captures d'écran dans `projet-2-compte-rendu-plan-communication/captures`.
+## Contenu du rendu
 
-### Jour 1 – Compte-rendu de la réunion de lancement ✅
+Chaque dossier contient les fichiers de travail (Word, Excel, PowerPoint), **une version PDF de chaque fichier** (lisible directement dans GitHub) et un dossier `captures`.
 
-Consignes couvertes : étapes 1 (réunion simulée) et 2 (compte-rendu structuré : décisions, actions, responsables, échéances).
+### Projet 1 – Présentation technique pour un public non technique ✅
 
-- [`1-compte-rendu-reunion-lancement.pdf`](projet-2-compte-rendu-plan-communication/1-compte-rendu-reunion-lancement.pdf) (version Word : `.docx`), 3 pages :
-  - informations de la réunion, participants et excusé, ordre du jour ;
-  - déroulement en 5 points, résumé de façon neutre ;
-  - **6 décisions** numérotées (D1 à D6), chacune avec la personne qui l'a prise ;
-  - **9 actions** (A1 à A9), chacune avec un seul responsable, une échéance et un statut ;
-  - points ouverts, prochaine réunion, et une grille de vérification du compte-rendu avant diffusion.
+- [`1-presentation-direction.pdf`](projet-1-presentation-non-technique/1-presentation-direction.pdf) (PowerPoint : `.pptx`) – 10 diapositives sans jargon, autour de 3 messages clés (plus sûr, coût connu, peu de dérangement), avec notes de présentation et minutage.
+- [`2-questions-reponses.pdf`](projet-1-presentation-non-technique/2-questions-reponses.pdf) – 13 questions probables du directeur avec les réponses préparées, et 2 questions dont la réponse est différée.
+- [`3-retour-ecrit.pdf`](projet-1-presentation-non-technique/3-retour-ecrit.pdf) – choix de vulgarisation, auto-évaluation, points à améliorer, grille d'observation pour le formateur ou un pair.
 
-![Compte-rendu, page 1](projet-2-compte-rendu-plan-communication/captures/compte-rendu-page-1.png)
+![Les 10 diapositives](projet-1-presentation-non-technique/captures/presentation-10-diapositives.png)
 
-### Jour 2 – Cartographie des parties prenantes (à venir)
+### Projet 2 – Compte-rendu de réunion et plan de communication projet ✅
 
-Étape 3 : placer chaque partie prenante sur une matrice intérêt / influence.
+- [`1-compte-rendu-reunion-lancement.pdf`](projet-2-compte-rendu-plan-communication/1-compte-rendu-reunion-lancement.pdf) – 6 décisions et 9 actions (un responsable et une échéance chacune), grille de vérification.
+- [`2-parties-prenantes-et-plan-de-communication.xlsx`](projet-2-compte-rendu-plan-communication/2-parties-prenantes-et-plan-de-communication.xlsx) ([PDF](projet-2-compte-rendu-plan-communication/2-parties-prenantes-et-plan-de-communication.pdf)) – 11 parties prenantes notées en intérêt et en influence, **stratégie calculée par formule**, matrice, plan de communication relié par formules, contrôles automatiques.
+- [`3-plan-de-communication.pdf`](projet-2-compte-rendu-plan-communication/3-plan-de-communication.pdf) – objectifs, cartographie, plan par partie prenante, calendrier, modèle de message aux utilisateurs, règles, indicateurs.
 
-### Jour 3 – Plan de communication et auto-évaluation (à venir)
+![Matrice intérêt / influence](projet-2-compte-rendu-plan-communication/captures/matrice-interet-influence.png)
 
-Étapes 4 et 5 : fréquence et canal de communication par partie prenante, puis plan de communication synthétique.
+### Projet 3 – Gestion d'un conflit d'équipe ✅
+
+- [`1-analyse-du-conflit.pdf`](projet-3-gestion-conflit-equipe/1-analyse-du-conflit.pdf) – faits, impacts, positions / intérêts / besoins (iceberg), causes profondes, niveau d'escalade, pistes.
+- [`2-compte-rendu-mediation.pdf`](projet-3-gestion-conflit-equipe/2-compte-rendu-mediation.pdf) – entretiens individuels puis commun, écoute active et communication non violente avec exemples, accord en 5 engagements.
+- [`3-plan-action-suivi.pdf`](projet-3-gestion-conflit-equipe/3-plan-action-suivi.pdf) – actions immédiates, suivi à J+7 et J+30, indicateurs, escalade, prévention, ce que j'ai appris comme médiateur.
+
+![Analyse du conflit](projet-3-gestion-conflit-equipe/captures/analyse-du-conflit-page-2.png)
+
+### Projet 4 – Rétrospective d'équipe et feedback 360 (à venir)
+
+### Projet 5 – Plan de leadership pour un projet complexe (à venir)
