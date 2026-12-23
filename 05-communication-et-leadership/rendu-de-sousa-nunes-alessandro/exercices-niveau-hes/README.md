@@ -36,7 +36,7 @@ Chaque exercice contient : l'objectif du module visé, l'énoncé, ma résolutio
 | 5 | Art oratoire et storytelling : récit de 3 minutes de la bascule | [PDF](exercice-5-storytelling.pdf) |
 | 6 | Résolution de problèmes : 5 pourquoi, Ishikawa et PDCA sur un incident du pilote | [PDF](exercice-6-resolution-de-problemes.pdf) |
 | 7 | Vision économique : budget détaillé et coût total sur 5 ans (formules, hypothèses sourcées) | [PDF](exercice-7-vision-economique.pdf), [Excel](exercice-7-vision-economique-calcul.xlsx) ([PDF du calcul](exercice-7-vision-economique-calcul.pdf)) |
-| 8 | Journal de bord réflexif (cycle de Gibbs) – à personnaliser | [PDF](exercice-8-journal-de-bord.pdf) |
+| 8 | Journal de bord réflexif (cycle de Gibbs) | [PDF](exercice-8-journal-de-bord.pdf) |
 | 9 | Préparation à l'examen oral : 20 questions et réponses | [PDF](exercice-9-preparation-oral.pdf) |
 
 ## Vérification des faits
