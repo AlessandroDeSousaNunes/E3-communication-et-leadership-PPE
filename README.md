@@ -4,10 +4,17 @@ Rendu de **De Sousa Nunes Alessandro – CFC 3** pour le cours 05 « Communicati
 
 Tout le travail se trouve dans [`05-communication-et-leadership/rendu-de-sousa-nunes-alessandro/`](05-communication-et-leadership/rendu-de-sousa-nunes-alessandro/README.md). Le README de ce dossier explique le contenu de chaque projet et les parties simulées en l'absence du formateur.
 
-| # | Projet | Dossier | État |
-|---|---|---|---|
-| 1 | Présentation technique pour un public non technique | `projet-1-presentation-non-technique` | ✅ |
-| 2 | Compte-rendu de réunion et plan de communication projet | `projet-2-compte-rendu-plan-communication` | ✅ |
-| 3 | Gestion d'un conflit d'équipe | `projet-3-gestion-conflit-equipe` | ✅ |
-| 4 | Rétrospective d'équipe et feedback 360 | — | à venir |
-| 5 | Plan de leadership pour un projet complexe | — | à venir |
+## Liens rapides
+
+| Quoi | Où |
+|---|---|
+| Tout le rendu (5 projets) | [`rendu-de-sousa-nunes-alessandro/`](05-communication-et-leadership/rendu-de-sousa-nunes-alessandro/README.md) |
+| Auto-évaluation | [`auto-evaluation.pdf`](05-communication-et-leadership/rendu-de-sousa-nunes-alessandro/auto-evaluation.pdf) |
+
+| # | Projet | Dossier |
+|---|---|---|
+| 1 | Présentation technique pour un public non technique | `projet-1-presentation-non-technique` |
+| 2 | Compte-rendu de réunion et plan de communication projet | `projet-2-compte-rendu-plan-communication` |
+| 3 | Gestion d'un conflit d'équipe | `projet-3-gestion-conflit-equipe` |
+| 4 | Rétrospective d'équipe et feedback 360 | `projet-4-retrospective-feedback-360` |
+| 5 | Plan de leadership pour un projet complexe | `projet-5-plan-leadership` |
