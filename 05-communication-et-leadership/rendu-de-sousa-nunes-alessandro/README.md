@@ -10,6 +10,8 @@ La consigne demande de choisir **un** des 5 projets. Comme pour mon rendu du cou
 
 ## Un seul cas pour tous les projets
 
+> Faits techniques vérifiés à la source : le serveur Exchange 2019 de la PME n'est plus supporté depuis le 14 octobre 2025 ([Microsoft Learn](https://learn.microsoft.com/lifecycle/products/exchange-server-2019)), Windows 10 non plus depuis la même date.
+
 Tous les projets portent sur la même situation, pour qu'ils se répondent : une PME de 20 personnes (la même que dans mon rendu du cours 306) remplace son serveur de messagerie, en fin de support, par **Microsoft 365**. On y retrouve une direction qui décide et finance, une équipe technique avec un prestataire, et des utilisateurs dont le travail change.
 
 | Projet | Ce qu'il apporte au cas |
@@ -82,6 +84,10 @@ Chaque dossier contient les fichiers de travail (Word, Excel, PowerPoint), **une
 - [`4-approfondissement-et-references.pdf`](projet-5-plan-leadership/4-approfondissement-et-references.pdf) – leadership situationnel (versions et limites), étapes de Tuckman sur les 12 semaines, diagnostic Lencioni, **tableau de délégation** (Delegation Poker), vision et sens.
 
 ![Présentation de la stratégie](projet-5-plan-leadership/captures/presentation-6-diapositives.png)
+
+## Exercices complémentaires de niveau HES
+
+Pour aller plus loin, j'ai pris comme référence le module **« Leadership et communication de projet » du Bachelor HES en informatique de gestion (HEG Genève, module 61-32)** et résolu 9 exercices sur les objectifs que mes projets ne couvraient pas : intelligence émotionnelle, gestion du temps, motivation et délégation, feedback, storytelling, résolution de problèmes, vision économique, journal de bord et préparation à l'oral. Voir [`exercices-niveau-hes/`](exercices-niveau-hes/README.md).
 
 ## Pour aller plus loin : méthodes, schémas et références
 

@@ -10,6 +10,7 @@ Tout le travail se trouve dans [`05-communication-et-leadership/rendu-de-sousa-n
 |---|---|
 | Tout le rendu (5 projets) | [`rendu-de-sousa-nunes-alessandro/`](05-communication-et-leadership/rendu-de-sousa-nunes-alessandro/README.md) |
 | Auto-évaluation | [`auto-evaluation.pdf`](05-communication-et-leadership/rendu-de-sousa-nunes-alessandro/auto-evaluation.pdf) |
+| Exercices de niveau HES (9) | [`exercices-niveau-hes/`](05-communication-et-leadership/rendu-de-sousa-nunes-alessandro/exercices-niveau-hes/README.md) |
 
 | # | Projet | Dossier |
 |---|---|---|
